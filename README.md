@@ -78,3 +78,7 @@ tests/          テスト (python -m unittest discover tests、API 不要)
 ## 動作環境
 
 Python 3.9 以上 / langgraph / anthropic SDK
+
+## ライセンス
+
+MIT License です。詳しくは [LICENSE](LICENSE) を参照してください。
